@@ -1,0 +1,10 @@
+// 常用函数表
+
+HAL_UART_Transmit(&串口句柄, 数据指针, 数据长度, 超时时间);    // 串口发送（阻塞方式）
+HAL_UART_Receive(&串口句柄, 数据指针, 数据长度, 超时时间);     // 串口接收（阻塞方式）
+
+HAL_UART_Transmit_IT(&串口句柄, 数据指针, 数据长度);           // 串口发送（中断方式）
+HAL_UART_Receive_IT(&串口句柄, 数据指针, 数据长度);            // 串口接收（中断方式）
+
+HAL_UART_Transmit_DMA(&串口句柄, 数据指针, 数据长度);          // 串口发送（DMA方式）
+HAL_UART_Receive_DMA(&串口句柄, 数据指针, 数据长度);           // 串口接收（DMA方式）
