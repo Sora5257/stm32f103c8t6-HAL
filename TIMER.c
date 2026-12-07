@@ -23,3 +23,6 @@ __HAL_TIM_SET_AUTORELOAD(&定时器句柄, 值);          // 设置自动重装�
 __HAL_TIM_SET_PRESCALER(&定时器句柄, 值);           // 设置预分频器（PSC）
 __HAL_TIM_GET_COUNTER(&定时器句柄);                 // 读取计数器（CNT）当前值
 __HAL_TIM_SET_COUNTER(&定时器句柄, 值);             // 设置计数器（CNT）当前值
+__HAL_TIM_GET_FLAG(&定时器句柄, 标志位);            // 获取定时器标志位的值，例：TIM_FLAG_TRIGGER为触发器中断标志位
+__HAL_TIM_CLEAR_FLAG(&定时器句柄, 标志位);          // 清0标志位
+__HAL_TIM_SET_COMPARE(&定时器句柄, 定时器通道，值);  // 设置比较寄存器
